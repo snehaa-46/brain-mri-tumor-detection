@@ -1,0 +1,59 @@
+/* PAGE */
+.landing-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #eef2f7, #f8fbff);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* CARD */
+.landing-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 450px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.landing-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.landing-subtitle {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* INFO BOX */
+.landing-info {
+  background: #f5f7fa;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.start-btn {
+  padding: 12px 24px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #0056b3;
+}
